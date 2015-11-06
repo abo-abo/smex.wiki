@@ -1,0 +1,1 @@
+Trying to use Smex with ivy backend. Did [this](http://oremacs.com/2015/04/16/ivy-mode/#comment-2345439694) already. When I load this version of smex.el, I can no longer `C-g` to exit the smex prompt. Seems to work fine if I don't load this smex.el. Any thoughts? 
